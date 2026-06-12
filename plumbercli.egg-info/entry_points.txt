@@ -1,0 +1,2 @@
+[console_scripts]
+plumber = plumbercli.main:cli

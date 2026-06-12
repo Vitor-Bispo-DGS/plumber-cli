@@ -1,0 +1,131 @@
+Metadata-Version: 2.4
+Name: plumbercli
+Version: 1.0.0
+Summary: Pipeline AI Agent Project Initializer — inicialize projetos de agentes de IA em modelo de pipeline.
+Author: PlumberCLI
+License: MIT
+Keywords: cli,ai,agents,pipeline,scaffold
+Classifier: Development Status :: 4 - Beta
+Classifier: Environment :: Console
+Classifier: Intended Audience :: Developers
+Classifier: License :: OSI Approved :: MIT License
+Classifier: Programming Language :: Python :: 3
+Classifier: Programming Language :: Python :: 3.10
+Classifier: Programming Language :: Python :: 3.11
+Classifier: Programming Language :: Python :: 3.12
+Classifier: Topic :: Software Development :: Code Generators
+Requires-Python: >=3.10
+Description-Content-Type: text/markdown
+Requires-Dist: typer>=0.12.0
+Requires-Dist: rich>=13.0.0
+
+# PlumberCLI 🔧
+
+**Pipeline AI Agent Project Initializer**
+
+PlumberCLI é uma ferramenta de linha de comando para inicializar projetos de agentes de IA em modelo de pipeline, com uma interface interativa moderna e elegante.
+
+---
+
+## Instalação
+
+### Desenvolvimento local
+
+```bash
+# Clone ou extraia o projeto
+cd plumbercli
+
+# Instale em modo editável (recomendado para desenvolvimento)
+pip install -e .
+
+# Ou instale normalmente
+pip install .
+```
+
+Após a instalação, o comando `plumber` estará disponível globalmente no seu PATH.
+
+### Via pipx (recomendado para uso global)
+
+```bash
+pipx install .
+```
+
+---
+
+## Uso
+
+```bash
+# Interface interativa completa (menu principal)
+plumber
+
+# Iniciar diretamente o fluxo de novo projeto
+plumber new
+
+# Exibir ajuda sobre o framework
+plumber help
+
+# Ver versão
+plumber version
+```
+
+---
+
+## O framework de pipeline
+
+O PlumberCLI gera a estrutura para projetos que seguem o framework de agentes em pipeline:
+
+| Componente | Descrição |
+|------------|-----------|
+| **Agente Mestre** | Orquestrador da pipeline (`0-master.agent.md`) |
+| **Subagentes** | Executam partes da tarefa, gerando artefatos |
+| **Skills** | Capacidades reutilizáveis pelos agentes |
+| **Artefatos** | Saídas: textos, mídia, código, documentação |
+
+### Estrutura gerada
+
+```
+meu-projeto/
+├── .github/
+│   ├── agents/
+│   │   ├── 0-master.agent.md
+│   │   ├── 1-agente-um.agent.md
+│   │   └── 2-agente-dois.agent.md
+│   ├── skills/
+│   │   ├── minha-skill/
+│   │   │   └── SKILL.md
+│   └── knowledge/
+│       └── .gitkeep
+├── artifact/
+│   └── .gitkeep
+├── input/
+│   └── .gitkeep
+├── dependencies/
+│   └── .gitkeep
+├── rag/
+│   └── .gitkeep
+└── .gitignore
+```
+
+---
+
+## Funcionalidades
+
+- **Interface TUI moderna** com Rich e navegação por teclado
+- **Criação guiada** de projetos com agentes e skills
+- **Seleção de ferramentas** por agente com multi-select interativo
+- **Reordenação dinâmica** de agentes
+- **Geração automática** de estrutura de pastas e arquivos
+- **Preparado para build** e instalação via pip/pipx
+
+---
+
+## Requisitos
+
+- Python 3.10+
+- Terminal Unix/Linux/macOS (para controle de teclado interativo)
+
+---
+
+## Licença
+
+MIT
